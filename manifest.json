@@ -1,0 +1,9 @@
+{
+  "id": "idea-cataloguer",
+  "name": "Idea Cataloguer",
+  "version": "0.1.0",
+  "minAppVersion": "1.4.0",
+  "description": "Catalogues the ideas you write by assigning each note a genre and tags with the Claude API, drawing from a controlled vocabulary that grows with your vault.",
+  "author": "joelyoonn",
+  "isDesktopOnly": false
+}
